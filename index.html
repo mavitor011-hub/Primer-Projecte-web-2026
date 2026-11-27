@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Open source, community-driven secrets manager.">
+<link rel="stylesheet" href="css/estil.css">
+<link rel="icon" type="image/jpeg" href="imagenes/favicon.jpg">
+<title>OpenBao</title>
+</head>
+<body>
+
+<!-- Menú y contenido -->
+<div style="overflow:auto">
+
+  <!-- Menú -->
+  <div class="menu">
+    <a href="https://openbao.org/blog/">Blog</a>
+    <a href="https://openbao.org/ecosystem/">Ecosystem</a>
+    <a href="https://openbao.org/docs/">Docs</a>
+    <a href="https://openbao.org/docs/api/">API</a>
+    <a href="https://openbao.org/downloads/">Downloads</a>
+    <a href="https://openbao.org/community/">Community</a>
+    <a href="https://github.com/openbao/openbao">GitHub ↗</a>
+  </div>
+
+  <!-- Cos principal -->
+  <div class="main">
+
+    <!-- Capçalera (ahora dentro de la columna central) -->
+    <div class="cap">
+      <img src="imagenes/OpenBao.svg" alt="Logo">
+      <h1>OpenBao</h1>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+      <p class="lf">
+        <span class="cuadro"></span>
+        THE <b>LINUX</b> FOUNDATION
+        <span class="azul">PROJECTS</span>
+      </p>
+
+      <h1>Manage, store, and distribute sensitive data with OpenBao</h1>
+
+      <p class="texto">
+        OpenBao is an open source, community-driven secrets manager
+        and fork of Vault managed by the Linux Foundation's OpenSSF.
+      </p>
+
+      <a href="#" class="boton claro">What is OpenBao?</a>
+      <a href="#" class="boton amarillo">Try it out!</a>
+    </div>
+
+    <!-- Use cases -->
+    <section class="use-cases">
+
+      <h2>Use cases</h2>
+
+      <h2>Secure Secret Storage</h2>
+      <p>
+        Arbitrary key/value secrets can be stored in OpenBao.
+        OpenBao encrypts these secrets prior to writing them to
+        persistent storage, so gaining access to the raw storage
+        is not enough to access your secrets.
+      </p>
+
+      <h2>Dynamic Secrets</h2>
+      <p>
+        OpenBao can generate secrets on-demand for some systems,
+        such as Kubernetes or SQL databases. After creating these
+        dynamic secrets, OpenBao will also automatically revoke
+        them after the lease is up.
+      </p>
+
+      <h2>Data Encryption</h2>
+      <p>
+        OpenBao provides encryption as a service with centralized
+        key management to simplify encrypting data in transit and
+        stored across clouds and datacenters.
+      </p>
+
+      <h2>Identity based access</h2>
+      <p>
+        Organizations need a way to manage identity sprawl with
+        the use of different clouds, services, and systems.
+        OpenBao solves this challenge by using a unified ACL
+        system to broker access to systems and secrets and merges
+        identities across providers.
+      </p>
+
+      <h2>Leasing and Renewal</h2>
+      <p>
+        All secrets in OpenBao have a lease associated with them.
+        At the end of the lease, OpenBao will automatically revoke
+        that secret. Clients are able to renew leases via built-in
+        renew APIs.
+      </p>
+
+      <h2>Revocation</h2>
+      <p>
+        OpenBao has built-in support for secret revocation.
+        OpenBao can revoke not only single secrets, but a tree
+        of secrets, for example all secrets read by a specific
+        user, or all secrets of a particular type.
+      </p>
+
+    </section>
+
+  </div>
+
+  <!-- Columna dreta -->
+  <div class="right">
+    <h2>Supporters</h2>
+
+    <div class="sp">
+      <img src="imagenes/git lab.jpg" alt="GitLab">
+      <h3>GitLab</h3>
+      <p>GitLab contributes to development and open-source community efforts of OpenBao.</p>
+    </div>
+
+    <div class="sp">
+      <img src="imagenes/controlo plane.jpg" alt="ControlPlane">
+      <h3>ControlPlane</h3>
+      <p><a href="https://control-plane.io/enterprise-for-openbao/">ControlPlane</a> contributes to development and <a href="https://control-plane.io/posts/why-we-support-openbao/">open-source community leadership</a> efforts of OpenBao.</p>
+    </div>
+
+    <div class="sp">
+      <img src="imagenes/SAP.jpg" alt="SAP">
+      <h3>SAP</h3>
+      <p>Several Developers from/on behalf of <a href="https://www.sap.com/">SAP SE</a> work full time on OpenBao (project funded by <a href="https://commission.europa.eu/strategy-and-policy/recovery-plan-europe_en">European Union - NextGenerationEU</a>).</p>
+    </div>
+
+    <div class="sp">
+      <img src="imagenes/liquid reply.jpg" alt="Liquid Reply">
+      <h3>Liquid Reply</h3>
+      <p><a href="https://liquidreply.net/en/">Liquid Reply</a> commits to OpenBao through core contributions, and by fostering community advocacy and growth.</p>
+    </div>
+
+    <div class="sp">
+      <img src="imagenes/fermilab.jpg" alt="Fermilab">
+      <h3>Fermilab</h3>
+      <p><a href="https://fnal.gov/">Fermilab</a> participates in OpenBao development, in particular for the JWT/OIDC authentication module and for packaging of OpenBao in EPEL.</p>
+    </div>
+
+    <div class="sp">
+      <img src="imagenes/adfini.jpg" alt="Adfinis">
+      <h3>Adfinis</h3>
+      <p><a href="https://www.adfinis.com/en/partners-and-products/openbao?mtm_campaign=openbao&amp;mtm_kwd=global&amp;mtm_source=openbao&amp;mtm_medium=website">Adfinis</a> commits to OpenBao through core contributions, open source leadership, and by fostering community advocacy and growth.</p>
+    </div>
+
+    <div class="sp">
+      <img src="imagenes/blendbyte.jpg" alt="Blendbyte">
+      <h3>Blendbyte</h3>
+      <p>Blendbyte sponsors OpenBao's RPM &amp; DEB package repository hosted on pkgs.openbao.org.</p>
+    </div>
+
+    <div class="sp">
+      <img src="imagenes/proton.png" alt="Proton">
+      <h3>Proton</h3>
+      <p>Proton sponsors its collaboration suite (email and calendar) for OpenBao maintainers.</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- Peu de pàgina -->
+<div class="peu">
+  <p>Copyright © 2026 Marcos Mancebo Blasco · Proyecto 1</p>
+
+  <p>
+    <a href="https://www.linkedin.com/company/openbao">LinkedIn</a> |
+    <a href="https://bsky.app/profile/openbao-official.bsky.social">Bluesky</a> |
+    <a href="https://www.youtube.com/@OpenBao">YouTube</a> |
+    <a href="https://www.instagram.com/openbao.official/">Instagram</a> |
+    <a href="https://www.threads.com/@openbao.official">Threads</a> |
+    <a href="https://github.com/openbao/openbao">GitHub</a>
+  </p>
+
+  <p>
+    <a href="https://openbao.org/sitemap.xml">Sitemap</a>
+  </p>
+</div>
+
+</body>
+</html>

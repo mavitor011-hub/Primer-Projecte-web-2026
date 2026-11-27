@@ -1,0 +1,233 @@
+* {
+  box-sizing: border-box;
+  font-family: "Noto Sans", Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  color: #222222;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ---------- Cabecera ---------- */
+.cap {
+  background-color: #35705d;
+  padding: 20px;
+  text-align: center;
+}
+
+.cap h1 {
+  color: white;
+  margin: 0;
+}
+
+.cap img {
+  height: 36px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+/* ---------- Menú ---------- */
+.menu {
+  float: left;
+  width: 20%;
+  padding: 15px;
+  text-align: center;
+}
+
+.menu a {
+  background-color: #e5e5e5;
+  padding: 10px;
+  margin-top: 7px;
+  display: block;
+  width: 100%;
+  color: #222222;
+  border-radius: 3px;
+}
+
+.menu a:hover {
+  background-color: #35705d;
+  color: white;
+}
+
+/* ---------- Contenido principal ---------- */
+.main {
+  float: left;
+  width: 60%;
+  padding: 0 20px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background-color: #35705d;
+  padding: 50px 20px 70px;
+  text-align: center;
+  font-size: 18px;
+  margin-top: 0;
+}
+
+.hero .lf {
+  height: 30px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 48px;
+  max-width: 750px;
+  margin: 0 auto 20px;
+  line-height: 1.25;
+}
+
+.hero .texto {
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+
+/* ---------- Botones ---------- */
+.boton {
+  display: inline-block;
+  padding: 13px 32px;
+  margin: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 3px;
+}
+
+.claro {
+  background-color: #e5e5e5;
+  color: #222222;
+}
+
+.amarillo {
+  background-color: #ffb400;
+  color: #ffffff;
+}
+
+/* ---------- Use cases ---------- */
+.use-cases {
+  width: 100%;
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.use-cases h2 {
+  color: #222222;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.use-cases h2:first-child {
+  font-size: 42px;
+  margin-top: 0;
+  margin-bottom: 35px;
+}
+
+.use-cases p {
+  color: #222222;
+  font-size: 17px;
+  line-height: 1.8;
+  margin: 0 auto 25px;
+}
+
+/* ---------- Columna derecha ---------- */
+.right {
+  background-color: #e5e5e5;
+  float: left;
+  width: 20%;
+  padding: 15px;
+  margin-top: 7px;
+  text-align: center;
+}
+
+.right h2 {
+  color: #222222;
+}
+
+.right p {
+  color: #222222;
+  line-height: 1.6;
+}
+
+/* ---------- Pie de página ---------- */
+.peu {
+  color: #ffffff;
+  background-color: #333333;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 7px;
+  clear: both;
+}
+
+.peu p {
+  color: #ffffff;
+  margin: 8px 0;
+}
+
+.peu a {
+  color: #ffffff;
+}
+
+.peu a:hover {
+  color: #ffb400;
+}
+
+/* ---------- Tablets y móviles ---------- */
+@media only screen and (max-width: 800px) {
+  .menu,
+  .main,
+  .right {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .use-cases h2:first-child {
+    font-size: 32px;
+  }
+}
+
+/* ---------- Móviles pequeños ---------- */
+@media only screen and (max-width: 620px) {
+  .menu,
+  .main,
+  .right {
+    width: 100%;
+  }
+
+  .main {
+    padding: 0 10px;
+  }
+
+  .hero {
+    padding: 35px 15px;
+  }
+
+  .hero .texto {
+    font-size: 18px;
+  }
+
+  .use-cases {
+    padding: 15px;
+  }
+
+  .use-cases h2 {
+    font-size: 24px;
+  }
+
+  .use-cases h2:first-child {
+    font-size: 32px;
+  }
+}
